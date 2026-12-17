@@ -22,7 +22,7 @@ public class Food {
     private BigDecimal carbs;
     private BigDecimal fat;
 
-    public Food(String source, String sourceId, String name, String brand, BigDecimal protein, BigDecimal kcal, BigDecimal carbs, BigDecimal fat) {
+    public Food(String source, String sourceId, String name, String brand, BigDecimal kcal, BigDecimal protein, BigDecimal carbs, BigDecimal fat) {
         this.source = source;
         this.sourceId = sourceId;
         this.name = name;
