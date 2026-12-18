@@ -20,10 +20,10 @@ public class User {
 
     }
 
-    public User(String email, String passwordHash, Instant createdAt) {
+    public User(String email, String passwordHash) {
         this.email = email;
         this.passwordHash = passwordHash;
-        this.createdAt = createdAt;
+        this.createdAt = Instant.now();
     }
 
     public Long getId() {
