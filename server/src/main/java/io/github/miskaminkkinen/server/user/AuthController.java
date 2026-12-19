@@ -4,6 +4,7 @@ import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 import io.github.miskaminkkinen.server.user.UserService;
+import org.springframework.security.web.csrf.CsrfToken;
 @RestController
 @RequestMapping("/api/auth")
 public class AuthController {
@@ -11,6 +12,11 @@ public class AuthController {
 
     public AuthController(UserService userService) {
         this.userService = userService;
+    }
+    @GetMapping("/csrf")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    public void csrf(CsrfToken token){
+        token.getToken();
     }
 
     @PostMapping("/register")
